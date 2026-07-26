@@ -8,6 +8,11 @@ from langchain_groq  import ChatGroq
 fast_api_obj=FastAPI()
 
 
+llm = ChatGroq(
+    api_key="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",
+    model="llama-3.3-70b-versatile"
+)
+
 
 
 @fast_api_obj.post("/resume_analyzing") #listens to fe request
